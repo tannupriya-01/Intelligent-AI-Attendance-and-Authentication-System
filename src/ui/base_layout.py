@@ -24,14 +24,15 @@ def style_background_dashboard():
             """,unsafe_allow_html=True)
 
 def style_base_layout():
+# asdasd
     st.markdown("""
         <style>
         @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&family=Outfit:wght@100..900&display=swap');
         /* Hide top bar of Streamlit */
-            #MainMenu, header, footer{
-                visibility: hidden;
-            }
+            # #MainMenu, header, footer{
+            #     visibility: hidden;
+            # }
             .block-container{
                 padding-top: 1.5 rem !important;
             }
@@ -52,7 +53,7 @@ def style_base_layout():
                 font-family: 'Outfit', sans-serif;
             }
             button{
-                background: #5865F2 !important;
+                background-color: #5865F2 !important;
                 border-radius: 1.5rem !important;
                 padding: 10px 20px !important;
                 color: white !important;
@@ -60,7 +61,7 @@ def style_base_layout():
                 transition: transform 0.25s ease-in-out !important; 
             }
             button[kind="Secondary"]{
-                background: #EB459E !important;
+                background-color: #EB459E !important;
                 border-radius: 1.5rem !important;
                 padding: 10px 20px !important;
                 color: white !important;
@@ -68,7 +69,7 @@ def style_base_layout():
                 transition: transform 0.25s ease-in-out !important; 
             }
             button[kind="tertiary"]{
-                background: black !important;
+                background-color: black !important;
                 border-radius: 1.5rem !important;
                 padding: 10px 20px !important;
                 color: white !important;

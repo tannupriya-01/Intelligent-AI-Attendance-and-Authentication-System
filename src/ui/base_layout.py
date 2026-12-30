@@ -34,7 +34,7 @@ def style_base_layout():
                 visibility: hidden;
             }
             .block-container{
-                padding-top: 1.5 rem !important;
+                padding-top: 1.5rem !important;
             }
             h1{
                 font-family: 'Climate Crisis', sans-serif !important;
@@ -60,7 +60,7 @@ def style_base_layout():
                 border: none !important;
                 transition: transform 0.25s ease-in-out !important; 
             }
-            button[kind="Secondary"]{
+            button[kind="secondary"]{
                 background-color: #EB459E !important;
                 border-radius: 1.5rem !important;
                 padding: 10px 20px !important;
